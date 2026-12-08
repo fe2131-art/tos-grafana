@@ -1,0 +1,59 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Grafana Open Source image, latest versioned
+    # release 13.3.2 (Alpine; the whole monitoring and
+    # observability platform is one container). This is the
+    # AGPL-3.0 OSS edition (grafana/grafana), not the
+    # separate Grafana Enterprise image.
+    image: grafana/grafana:13.3.2
+    container_name: __APP_ID__
+    hostname: grafana
+    restart: unless-stopped
+    # Upstream's documented bind-mount guidance: start the
+    # container with the host user's ID so it can write the
+    # mapped data directory (the image default user is UID
+    # 472). Files in the TOS data folder stay owned by the
+    # NAS admin user (same choice as komga and vikunja).
+    user: "1000:1000"
+    volumes:
+      # Official layout: /var/lib/grafana holds the embedded
+      # SQLite database (configuration, users, dashboards
+      # and data sources) and installed plugins. It is the
+      # TOS data folder itself. Back the whole folder up
+      # with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/grafana
+    # Web interface and APIs only (port 3000 inside the
+    # container).
+    ports:
+      - "18128:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No command: override — the image Entrypoint (/run.sh)
+    # boots the server as-is. No credentials are packaged:
+    # on first use, sign in with the upstream default
+    # administrator account admin / admin and change the
+    # password when prompted (embedded SQLite, so no
+    # external database is needed; self sign-up and
+    # anonymous access are disabled by upstream default).
+    # Until the password is changed, anyone who can reach
+    # the port could sign in as administrator, so change it
+    # promptly and keep it on a trusted LAN; the .lang says
+    # so in all 26 languages.
+    healthcheck:
+      # The Alpine image ships curl (verified live); the
+      # probe is a curl GET of the unauthenticated
+      # /api/health endpoint. Cold start measured ~54s to
+      # HTTP listen in the boot check (first-run SQLite
+      # migrations), hence the longer start_period.
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18128
+    protocol: http

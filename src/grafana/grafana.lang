@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Grafana TOS 7 Docker application.
+# File name MUST be: grafana.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana 是一款为 TerraMaster NAS 打造的开源监控与可观测性平台：在 Web 界面中通过仪表板查询、可视化您数据源中的指标与日志并设置告警。基于 Grafana 开源版官方 Docker 镜像打包（AGPL-3.0 许可证），内置 SQLite，单个容器即是完整安装。首次使用时，使用上游默认管理员账户 admin / admin 登录，并在提示时修改密码；请尽快修改，在修改之前仅在可信的局域网中使用。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana 是一款為 TerraMaster NAS 打造的開源監控與可觀測性平台：在 Web 介面中透過儀表板查詢、視覺化您資料來源中的指標與日誌並設定告警。基於 Grafana 開源版官方 Docker 映像打包（AGPL-3.0 授權），內置 SQLite，單個容器即是完整安裝。首次使用時，使用上游預設管理員帳戶 admin / admin 登入，並在提示時修改密碼；請盡快修改，在修改之前僅在可信的區域網路中使用。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana is an open-source monitoring and observability platform for your TerraMaster NAS: query, visualize and alert on metrics and logs from your data sources with dashboards in the web interface. Packaged from the official Grafana Open Source Docker image (AGPL-3.0 license) with embedded SQLite, so a single container is a complete installation. On first use, sign in with the upstream default administrator account admin / admin and change the password when prompted; do so promptly and keep it on a trusted LAN until changed. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana는 TerraMaster NAS를 위한 오픈소스 모니터링 및 관찰 가능성 플랫폼입니다. 웹 인터페이스의 대시보드로 데이터 소스의 메트릭과 로그를 조회하고 시각화하며 알림을 설정할 수 있습니다. Grafana 오픈소스 공식 Docker 이미지(AGPL-3.0 라이선스)로 패키징되었으며 SQLite가 내장되어 단일 컨테이너가 완전한 설치입니다. 처음 사용할 때 업스트림 기본 관리자 계정 admin / admin으로 로그인하고 안내에 따라 비밀번호를 변경하세요. 신속히 변경하고, 변경 전까지는 신뢰할 수 있는 LAN에서만 사용하세요. 데이터는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana は TerraMaster NAS のためのオープンソースの監視・オブザーバビリティプラットフォームです。Web インターフェースのダッシュボードで、データソースのメトリクスやログを検索・可視化し、アラートを設定できます。Grafana Open Source 公式 Docker イメージ（AGPL-3.0 ライセンス）でパッケージ化され、SQLite 内蔵のため単一コンテナで完全なインストールです。初回使用時は上流の既定管理者アカウント admin / admin でサインインし、プロンプトに従ってパスワードを変更してください。速やかに変更し、変更までは信頼できる LAN 内でのみ使用してください。データは TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana ist eine Open-Source-Plattform für Monitoring und Observability für Ihr TerraMaster NAS: Fragen Sie Metriken und Logs aus Ihren Datenquellen ab, visualisieren Sie sie mit Dashboards in der Weboberfläche und richten Sie Alarme ein. Gepackt aus dem offiziellen Grafana Open Source Docker-Image (AGPL-3.0-Lizenz) mit eingebettetem SQLite, sodass ein einzelner Container eine vollständige Installation ist. Melden Sie sich bei der ersten Verwendung mit dem standardmäßigen Administratorkonto admin / admin an und ändern Sie das Passwort, wenn Sie dazu aufgefordert werden; tun Sie dies umgehend und nutzen Sie es bis dahin nur in einem vertrauenswürdigen LAN. Die Daten werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana est une plateforme open source de supervision et d'observabilité pour votre NAS TerraMaster : interrogez, visualisez et créez des alertes sur les métriques et les journaux de vos sources de données avec des tableaux de bord dans l'interface web. Empaqueté à partir de l'image Docker officielle Grafana Open Source (licence AGPL-3.0) avec SQLite intégré, un seul conteneur constitue une installation complète. Lors de la première utilisation, connectez-vous avec le compte administrateur par défaut admin / admin et changez le mot de passe lorsque vous y êtes invité ; faites-le rapidement et gardez-le sur un réseau local de confiance jusqu'au changement. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste des données de votre NAS."
+
+[it-it]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana è una piattaforma open source di monitoraggio e osservabilità per il tuo NAS TerraMaster: interroga, visualizza e crea avvisi su metriche e log delle tue origini dati con dashboard nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale Grafana Open Source (licenza AGPL-3.0) con SQLite integrato, un singolo contenitore è un'installazione completa. Al primo utilizzo, accedi con l'account amministratore predefinito admin / admin e cambia la password quando richiesto; fallo prontamente e mantienilo su una LAN affidabile fino alla modifica. I dati sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana es una plataforma de código abierto de monitorización y observabilidad para tu NAS TerraMaster: consulta, visualiza y crea alertas sobre métricas y registros de tus fuentes de datos con paneles en la interfaz web. Empaquetado desde la imagen Docker oficial de Grafana Open Source (licencia AGPL-3.0) con SQLite integrado, un solo contenedor es una instalación completa. En el primer uso, inicia sesión con la cuenta de administrador predeterminada admin / admin y cambia la contraseña cuando se te pida; hazlo pronto y mantenlo en una LAN de confianza hasta cambiarla. Los datos se guardan en la carpeta de datos de TOS; haz una copia de seguridad junto con el resto de datos de tu NAS."
+
+[hu-hu]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "A Grafana egy nyílt forráskódú monitorozó és megfigyelhetőségi platform a TerraMaster NAS-hoz: kérdezze le, jelenítse meg és állítson be riasztásokat az adatforrásai metrikáira és naplóira a webes felület irányítópultjaival. A hivatalos Grafana Open Source Docker-képből csomagolva (AGPL-3.0 licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Első használatkor jelentkezzen be az alapértelmezett admin / admin rendszergazdai fiókkal, és a felszólításra változtassa meg a jelszót; tegye meg mielőbb, és a változtatásig csak megbízható LAN-on használja. Az adatok a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana to otwarta platforma monitorowania i obserwowalności dla Twojego NAS TerraMaster: zapytuj, wizualizuj i ustawiaj alerty dla metryk i logów ze źródeł danych za pomocą pulpitów w interfejsie webowym. Spakowana z oficjalnego obrazu Docker Grafana Open Source (licencja AGPL-3.0) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Przy pierwszym użyciu zaloguj się domyślnym kontem administratora admin / admin i zmień hasło, gdy zostaniesz o to poproszony; zrób to niezwłocznie i do czasu zmiany używaj tylko w zaufanej sieci LAN. Dane są przechowywane w folderze danych TOS; twórz jego kopie zapasowe wraz z resztą danych NAS."
+
+[tr-tr]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana, TerraMaster NAS'ınız için açık kaynaklı bir izleme ve gözlemlenebilirlik platformudur: web arayüzündeki panolarla veri kaynaklarınızdaki metrikleri ve günlükleri sorgulayın, görselleştirin ve uyarılar oluşturun. Resmi Grafana Open Source Docker görüntüsünden (AGPL-3.0 lisansı) gömülü SQLite ile paketlenmiştir, böylece tek bir kapsayıcı eksiksiz bir kurulumdur. İlk kullanımda varsayılan yönetici hesabı admin / admin ile oturum açın ve istendiğinde parolayı değiştirin; bunu hemen yapın ve değiştirene kadar güvenilir bir LAN'da tutun. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana — платформа мониторинга и наблюдаемости с открытым исходным кодом для вашего NAS TerraMaster: запрашивайте, визуализируйте метрики и журналы из источников данных и настраивайте оповещения с помощью дашбордов в веб-интерфейсе. Упаковано из официального Docker-образа Grafana Open Source (лицензия AGPL-3.0) со встроенным SQLite, поэтому один контейнер — это полная установка. При первом использовании войдите с учётной записью администратора по умолчанию admin / admin и смените пароль, когда будет предложено; сделайте это незамедлительно и до смены используйте только в доверенной локальной сети. Данные хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "O Grafana é uma plataforma de monitorização e observabilidade de código aberto para o seu NAS TerraMaster: consulte, visualize e crie alertas sobre métricas e registos das suas fontes de dados com painéis na interface web. Empacotado a partir da imagem Docker oficial Grafana Open Source (licença AGPL-3.0) com SQLite incorporado, um único contentor é uma instalação completa. Na primeira utilização, inicie sessão com a conta de administrador predefinida admin / admin e altere a palavra-passe quando solicitado; faça-o prontamente e mantenha-o numa LAN de confiança até à alteração. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana je open-source platforma pro monitorování a observabilitu pro váš NAS TerraMaster: dotazujte se, vizualizujte a nastavujte upozornění na metriky a protokoly z vašich zdrojů dat pomocí dashboardů ve webovém rozhraní. Zabalená z oficiálního Docker obrazu Grafana Open Source (licence AGPL-3.0) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Při prvním použití se přihlaste výchozím účtem správce admin / admin a na výzvu změňte heslo; učiňte tak neprodleně a do změny používejte pouze v důvěryhodné LAN. Data jsou uložena ve složce dat TOS; zálohujte ji se zbytkem dat NAS."
+
+[da-dk]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana er en open source-platform til overvågning og observability til din TerraMaster NAS: forespørg, visualiser og opret alarmer på metrikker og logs fra dine datakilder med dashboards i webgrænsefladen. Pakket fra det officielle Grafana Open Source Docker-image (AGPL-3.0-licens) med indlejret SQLite, så en enkelt container er en komplet installation. Ved første brug skal du logge ind med standardadministratorkontoen admin / admin og ændre adgangskoden, når du bliver bedt om det; gør det hurtigt, og hold den på et betroet LAN, indtil den er ændret. Data gemmes i TOS-data-mappen; sikkerhedskopier den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana is een open-sourceplatform voor monitoring en observability voor uw TerraMaster NAS: bevraag, visualiseer en stel waarschuwingen in op metrieken en logs uit uw gegevensbronnen met dashboards in de webinterface. Verpakt vanuit het officiële Grafana Open Source Docker-image (AGPL-3.0-licentie) met ingebouwde SQLite, zodat één container een volledige installatie is. Log bij het eerste gebruik in met het standaard beheerdersaccount admin / admin en wijzig het wachtwoord wanneer daarom wordt gevraagd; doe dit snel en houd het tot de wijziging op een vertrouwd LAN. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van met de rest van uw NAS-gegevens."
+
+[nb-no]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana er en åpen kildekode-plattform for overvåking og observability for din TerraMaster NAS: spør, visualiser og opprett varsler på metrikker og logger fra datakildene dine med dashbord i nettgrensesnittet. Pakket fra det offisielle Grafana Open Source Docker-bildet (AGPL-3.0-lisens) med innebygd SQLite, så én container er en komplett installasjon. Ved første bruk logger du inn med standard administratorkonto admin / admin og endrer passordet når du blir bedt om det; gjør det raskt og hold den på et pålitelig LAN til det er endret. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana är en öppen källkodsplattform för övervakning och observability för din TerraMaster NAS: fråga, visualisera och skapa larm på mätvärden och loggar från dina datakällor med instrumentpaneler i webbgränssnittet. Paketerad från den officiella Grafana Open Source Docker-avbildningen (AGPL-3.0-licens) med inbäddad SQLite, så en enda container är en komplett installation. Vid första användning loggar du in med standardadministratörskontot admin / admin och ändrar lösenordet när du uppmanas; gör det omgående och håll den på ett betrott LAN tills det ändrats. Data lagras i TOS-datamappen; säkerhetskopiera den med resten av dina NAS-data."
+
+[el-gr]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Το Grafana είναι μια πλατφόρμα παρακολούθησης και παρατηρησιμότητας ανοιχτού κώδικα για το TerraMaster NAS σας: αναζητήστε, οπτικοποιήστε και δημιουργήστε ειδοποιήσεις για μετρικές και αρχεία καταγραφής από τις πηγές δεδομένων σας με πίνακες ελέγχου στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker Grafana Open Source (άδεια AGPL-3.0) με ενσωματωμένο SQLite, ώστε ένα μόνο κοντέινερ να αποτελεί πλήρη εγκατάσταση. Κατά την πρώτη χρήση, συνδεθείτε με τον προεπιλεγμένο λογαριασμό διαχειριστή admin / admin και αλλάξτε τον κωδικό πρόσβασης όταν σας ζητηθεί· κάντε το άμεσα και κρατήστε το σε αξιόπιστο LAN μέχρι την αλλαγή. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS."
+
+[ro-ro]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana este o platformă open-source de monitorizare și observabilitate pentru NAS-ul dvs. TerraMaster: interogați, vizualizați și creați alerte pentru metrici și jurnale din sursele dvs. de date cu tablouri de bord în interfața web. Ambalat din imaginea Docker oficială Grafana Open Source (licență AGPL-3.0) cu SQLite încorporat, un singur container este o instalare completă. La prima utilizare, conectați-vă cu contul de administrator implicit admin / admin și schimbați parola când vi se solicită; faceți acest lucru prompt și păstrați-l într-o rețea LAN de încredere până la schimbare. Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana คือแพลตฟอร์มการตรวจสอบและสังเกตการณ์แบบโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: คิวรี แสดงภาพ และตั้งการแจ้งเตือนเมตริกและบันทึกจากแหล่งข้อมูลของคุณด้วยแดชบอร์ดในเว็บอินเทอร์เฟซ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Grafana Open Source (สัญญาอนุญาต AGPL-3.0) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ เมื่อใช้ครั้งแรก ให้ลงชื่อเข้าใช้ด้วยบัญชีผู้ดูแลระบบเริ่มต้น admin / admin และเปลี่ยนรหัสผ่านเมื่อได้รับแจ้ง โปรดเปลี่ยนทันทีและใช้เฉพาะใน LAN ที่เชื่อถือได้จนกว่าจะเปลี่ยน ข้อมูลจะถูกเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือ"
+
+[vi-vn]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana là nền tảng giám sát và quan sát mã nguồn mở cho NAS TerraMaster của bạn: truy vấn, trực quan hóa và tạo cảnh báo trên số liệu và nhật ký từ các nguồn dữ liệu bằng bảng điều khiển trong giao diện web. Được đóng gói từ hình ảnh Docker chính thức Grafana Open Source (giấy phép AGPL-3.0) với SQLite tích hợp, một container duy nhất là bản cài đặt hoàn chỉnh. Khi sử dụng lần đầu, đăng nhập bằng tài khoản quản trị mặc định admin / admin và đổi mật khẩu khi được nhắc; hãy đổi ngay và giữ trong LAN đáng tin cậy cho đến khi đổi. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana adalah platform pemantauan dan observabilitas sumber terbuka untuk NAS TerraMaster Anda: kueri, visualisasikan, dan buat peringatan pada metrik dan log dari sumber data Anda dengan dasbor di antarmuka web. Dikemas dari citra Docker resmi Grafana Open Source (lisensi AGPL-3.0) dengan SQLite tertanam, sehingga satu kontainer adalah instalasi lengkap. Pada penggunaan pertama, masuk dengan akun administrator bawaan admin / admin dan ubah kata sandi saat diminta; lakukan segera dan simpan di LAN tepercaya hingga diubah. Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya."
+
+[ar-sa]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana هي منصة مراقبة وقابلية ملاحظة مفتوحة المصدر لجهاز TerraMaster NAS الخاص بك: استعلم عن المقاييس والسجلات من مصادر بياناتك وصوّرها وأنشئ تنبيهات عليها باستخدام لوحات المعلومات في واجهة الويب. مُعبأة من صورة Docker الرسمية Grafana Open Source (ترخيص AGPL-3.0) مع SQLite مدمج، بحيث تكون حاوية واحدة تثبيتًا كاملًا. عند الاستخدام الأول، سجّل الدخول بحساب المسؤول الافتراضي admin / admin وغيّر كلمة المرور عند المطالبة؛ افعل ذلك فورًا واحتفظ بها على شبكة LAN موثوقة حتى التغيير. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Grafana"
+auth = "__PUBLISHER__"
+descript = "Grafana היא פלטפורמת ניטור ותצפית בקוד פתוח עבור ה-NAS של TerraMaster: שאלו, הדמיו וצרו התראות על מדדים ויומנים ממקורות הנתונים שלכם באמצעות לוחות מחוונים בממשק האינטרנט. ארוז מתמונת Docker הרשמית של Grafana Open Source (רישיון AGPL-3.0) עם SQLite מוטמע, כך שמכולה אחת היא התקנה מלאה. בשימוש ראשון, היכנסו עם חשבון מנהל ברירת המחדל admin / admin ושנו את הסיסמה כאשר תתבקשו; עשו זאת מיד והחזיקו ברשת LAN מהימנה עד לשינוי. הנתונים נשמרים בתיקיית נתוני TOS; גבו אותה עם שאר נתוני ה-NAS."
